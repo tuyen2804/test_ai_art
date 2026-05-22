@@ -1,0 +1,94 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local config
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/compiler.xml
+.idea/jarRepositories.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/deploymentTargetSelector.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+outputs/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+obj/
+
+# Captures
+captures/
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+hs_err_pid*
+
+# Temp files
+*.tmp
+*.temp
+
+# Keystore / signing (QUAN TRỌNG)
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Google / Firebase secrets
+google-services.json
+firebase-service-account.json
+serviceAccountKey.json
+
+# NDK / CMake
+.cmake/
+
+# Profiling
+*.hprof
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/tmp/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Navigation Safe Args
+.navigation/
+
+# Room schema (nếu không cần commit)
+schemas/
+
+# VS Code
+.vscode/
+
+# macOS metadata
+.AppleDouble
+.LSOverride
