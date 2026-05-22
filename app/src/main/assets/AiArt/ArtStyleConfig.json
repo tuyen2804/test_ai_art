@@ -1,0 +1,794 @@
+{
+  "version": 52,
+  "data": [
+    {
+      "name": "Life Glow",
+      "modelType": "aigc-newyear-comic",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/LifeGlow_before.webp",
+      "styleCoverFilePath": "ImageAssets/LifeGlow_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Snowfall",
+      "modelType": "aigc-snowy",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/Snowfall_before.webp",
+      "styleCoverFilePath": "ImageAssets/Snowfall_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Real Fantasy2",
+      "modelType": "aigc-real-fantasy",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/realFantasy2_before.webp",
+      "styleCoverFilePath": "ImageAssets/realFantasy2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Emoji Twin 2",
+      "modelType": "aigc-emoji",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Emoji2_before.webp",
+      "styleCoverFilePath": "ImageAssets/Emoji2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Cube Morph 2",
+      "modelType": "aigc-minecraft",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/minecraft2_before.webp",
+      "styleCoverFilePath": "ImageAssets/minecraft2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Anime 2D 2",
+      "modelType": "aigc-anime2",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/anime22_before.webp",
+      "styleCoverFilePath": "ImageAssets/anime22_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Wedding Dress1",
+      "modelType": "aigc-real-wedding",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/weddingdress1_before.webp",
+      "styleCoverFilePath": "ImageAssets/weddingdress1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Posh Paws",
+      "modelType": "aigc-animal",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/PoshPaws_before.webp",
+      "styleCoverFilePath": "ImageAssets/PoshPaws_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Firework1",
+      "modelType": "aigc-newyear",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/firework1_before.webp",
+      "styleCoverFilePath": "ImageAssets/firework1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Xmas Dress",
+      "modelType": "aigc-xmasdress",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/xmasdress_before.webp",
+      "styleCoverFilePath": "ImageAssets/xmasdress_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Felted Craft 2",
+      "modelType": "aigc-felt",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Craft2_before.webp",
+      "styleCoverFilePath": "ImageAssets/Craft2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Capsule Cutie 1",
+      "modelType": "aigc-ipbd",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Capsule1_before.webp",
+      "styleCoverFilePath": "ImageAssets/Capsule1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Rubber 1",
+      "modelType": "aigc-rubber",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/rubber1_before.webp",
+      "styleCoverFilePath": "ImageAssets/rubber1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Left Bank 1",
+      "modelType": "aigc-picture-book",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Leftbank1_before.webp",
+      "styleCoverFilePath": "ImageAssets/Leftbank1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Pin Badge 1",
+      "modelType": "aigc-kbadge",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/PinBadge1_before.webp",
+      "styleCoverFilePath": "ImageAssets/PinBadge1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Fisheye Cutie 1",
+      "modelType": "aigc-fisheye",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Fisheye1_before.webp",
+      "styleCoverFilePath": "ImageAssets/Fisheye1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Chibiddy 1",
+      "modelType": "aigc-xiaoxin",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/Chibiddy1_before.webp",
+      "styleCoverFilePath": "ImageAssets/Chibiddy1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Christmas Anime 1",
+      "modelType": "aigc-christmas",
+      "unlockType": "LimitPro",
+      "originCoverFilePath": "ImageAssets/christmas1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/christmas1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Halloween1",
+      "modelType": "aigc-halloween",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/halloween1_before.webp",
+      "styleCoverFilePath": "ImageAssets/halloween1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "HallowInk",
+      "modelType": "aigc-wsj",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/HallowInk_before.webp",
+      "styleCoverFilePath": "ImageAssets/HallowInk_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Figure Xmas",
+      "modelType": "aigc-xmasfigure",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/FigureXmas_before.webp",
+      "styleCoverFilePath": "ImageAssets/FigureXmas_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Toy Box 1",
+      "modelType": "aigc-toy01",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/toybox1_before.webp",
+      "styleCoverFilePath": "ImageAssets/toybox1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Nostalgia Art 1",
+      "modelType": "aigc-ghibli",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/ghibli1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/ghibli1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Starry Tales 2",
+      "modelType": "aigc-starry",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/starry2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/starry2_after.jpg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "Livehouse",
+      "modelType": "aigc-3dlive",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Livehouse_before.webp",
+      "styleCoverFilePath": "ImageAssets/Livehouse_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Pix Art 1",
+      "modelType": "aigc-piske",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/piske1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/piske1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Barbie 1",
+      "modelType": "aigc-real-barbie",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/barbie1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/barbie1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Left Bank 2",
+      "modelType": "aigc-picture-book",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Leftbank2_before.webp",
+      "styleCoverFilePath": "ImageAssets/Leftbank2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Felted Craft 1",
+      "modelType": "aigc-felt",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Craft1_before.webp",
+      "styleCoverFilePath": "ImageAssets/Craft1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Emoji Twin 1",
+      "modelType": "aigc-emoji",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Emoji1_before.webp",
+      "styleCoverFilePath": "ImageAssets/Emoji1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Cube Me 1",
+      "modelType": "aigc-funko",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/cubeme1_before.webp",
+      "styleCoverFilePath": "ImageAssets/cubeme1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Cartoons 1",
+      "modelType": "aigc-cartoons",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/cartoons1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/cartoons1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Capsule Cutie 2",
+      "modelType": "aigc-ipbd",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Capsule2_before.webp",
+      "styleCoverFilePath": "ImageAssets/Capsule2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Fisheye Cutie 2",
+      "modelType": "aigc-fisheye",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/Fisheye2_before.webp",
+      "styleCoverFilePath": "ImageAssets/Fisheye2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Pin Badge 2",
+      "modelType": "aigc-kbadge",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/PinBadge2_before.webp",
+      "styleCoverFilePath": "ImageAssets/PinBadge2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Chibiddy 2",
+      "modelType": "aigc-xiaoxin",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/Chibiddy2_before.webp",
+      "styleCoverFilePath": "ImageAssets/Chibiddy2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Mystery Box 2",
+      "modelType": "aigc-boxtoy",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/MysteryBox2_before.webp",
+      "styleCoverFilePath": "ImageAssets/MysteryBox2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Cube Morph 1",
+      "modelType": "aigc-minecraft",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/minecraft1_before.webp",
+      "styleCoverFilePath": "ImageAssets/minecraft1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Toy Box 2",
+      "modelType": "aigc-toy01",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/toybox2_before.webp",
+      "styleCoverFilePath": "ImageAssets/toybox2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Moment 2",
+      "modelType": "aigc-polaroid",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/moment2_before.webp",
+      "styleCoverFilePath": "ImageAssets/moment2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Cube Me 2",
+      "modelType": "aigc-funko",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/cubeme2_before.webp",
+      "styleCoverFilePath": "ImageAssets/cubeme2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "PS2 Game 1",
+      "modelType": "aigc-ps2game",
+      "unlockType": "LimitPro",
+      "originCoverFilePath": "ImageAssets/ps2game1_before.webp",
+      "styleCoverFilePath": "ImageAssets/ps2game1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Jade 2",
+      "modelType": "aigc-jade",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/jade2_before.webp",
+      "styleCoverFilePath": "ImageAssets/jade2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Anime 2D 1",
+      "modelType": "aigc-anime2",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/anime21_before.webp",
+      "styleCoverFilePath": "ImageAssets/anime21_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Nostalgia Art 2",
+      "modelType": "aigc-ghibli",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/ghibli2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/ghibli2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Gothic Anime 1",
+      "modelType": "aigc-gothic",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/gothic1_before.webp",
+      "styleCoverFilePath": "ImageAssets/gothic1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Clay Art 1",
+      "modelType": "aigc-clay",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/clay1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/clay1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Maiden Dress 1",
+      "modelType": "aigc-maid",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/maid1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/maid1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Lovely Sailor 1",
+      "modelType": "aigc-kavaii",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/kavaii1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/kavaii1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Wedding Dress2",
+      "modelType": "aigc-real-wedding",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/weddingdress2_before.webp",
+      "styleCoverFilePath": "ImageAssets/weddingdress2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Real Fantasy1",
+      "modelType": "aigc-real-fantasy",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/realFantasy1_before.webp",
+      "styleCoverFilePath": "ImageAssets/realFantasy1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Rubber 2",
+      "modelType": "aigc-rubber",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/rubber2_before.webp",
+      "styleCoverFilePath": "ImageAssets/rubber2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "PS2 Game 2",
+      "modelType": "aigc-ps2game",
+      "unlockType": "LimitPro",
+      "originCoverFilePath": "ImageAssets/ps2game2_before.webp",
+      "styleCoverFilePath": "ImageAssets/ps2game2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Barbie 2",
+      "modelType": "aigc-real-barbie",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/barbie2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/barbie2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Mystery Box 1",
+      "modelType": "aigc-boxtoy",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/MysteryBox1_before.webp",
+      "styleCoverFilePath": "ImageAssets/MysteryBox1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Firework2",
+      "modelType": "aigc-newyear",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/firework2_before.webp",
+      "styleCoverFilePath": "ImageAssets/firework2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Bizarre Anime 2",
+      "modelType": "aigc-journey",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/journey2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/journey2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Clay Art 2",
+      "modelType": "aigc-clay",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/clay2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/clay2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Cartoons 2",
+      "modelType": "aigc-cartoons",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/cartoons2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/cartoons2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Pix Art 2",
+      "modelType": "aigc-piske",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/piske2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/piske2_after.jpg",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "name": "Halloween2",
+      "modelType": "aigc-halloween",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/halloween2_before.webp",
+      "styleCoverFilePath": "ImageAssets/halloween2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Moment 1",
+      "modelType": "aigc-polaroid",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/moment1_before.webp",
+      "styleCoverFilePath": "ImageAssets/moment1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Christmas Anime 3",
+      "modelType": "aigc-christmas",
+      "unlockType": "LimitPro",
+      "originCoverFilePath": "ImageAssets/christmas3_before.jpg",
+      "styleCoverFilePath": "ImageAssets/christmas3_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Starry Tales 1",
+      "modelType": "aigc-starry",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/starry1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/starry1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Maiden Dress 2",
+      "modelType": "aigc-maid",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/maid2_before.webp",
+      "styleCoverFilePath": "ImageAssets/maid2_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Bizarre Anime 1",
+      "modelType": "aigc-journey",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/journey1_before.jpg",
+      "styleCoverFilePath": "ImageAssets/journey1_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Lovely Sailor 2",
+      "modelType": "aigc-kavaii",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/kavaii2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/kavaii2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Maiden Dress 3",
+      "modelType": "aigc-maid",
+      "unlockType": "Ad",
+      "originCoverFilePath": "ImageAssets/maid3_before.jpg",
+      "styleCoverFilePath": "ImageAssets/maid3_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Jade 1",
+      "modelType": "aigc-jade",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/jade1_before.webp",
+      "styleCoverFilePath": "ImageAssets/jade1_after.webp",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Gothic Anime 2",
+      "modelType": "aigc-gothic",
+      "unlockType": "Pro",
+      "originCoverFilePath": "ImageAssets/gothic2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/gothic2_after.jpg",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "name": "Christmas Anime 2",
+      "modelType": "aigc-christmas",
+      "unlockType": "LimitPro",
+      "originCoverFilePath": "ImageAssets/christmas2_before.jpg",
+      "styleCoverFilePath": "ImageAssets/christmas2_after.jpg",
+      "width": 300,
+      "height": 300
+    }
+  ],
+  "config": [
+    {
+      "model": "aigc-newyear-comic",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-snowy",
+      "defaultDenoising": 1.1
+    },
+    {
+      "model": "aigc-xmasfigure",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-xmasdress",
+      "defaultDenoising": 0.7
+    },
+    {
+      "model": "aigc-animal",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-3dlive",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-wsj",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-aigc-picture-book",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-felt",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-ipbd",
+      "defaultDenoising": 0.9
+    },
+    {
+      "model": "aigc-fisheye",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-kbadge",
+      "defaultDenoising": 0.95
+    },
+    {
+      "model": "aigc-boxtoy",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-xiaoxin",
+      "defaultDenoising": 0.9
+    },
+    {
+      "model": "aigc-funko",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-polaroid",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-toy01",
+      "defaultDenoising": 1
+    },
+    {
+      "model": "aigc-minecraft",
+      "defaultDenoising": 0.65
+    },
+    {
+      "model": "aigc-real-wedding",
+      "defaultDenoising": 0.75
+    },
+    {
+      "model": "aigc-real-fantasy",
+      "defaultDenoising": 0.8
+    },
+    {
+      "model": "aigc-newyear",
+      "defaultDenoising": 0.7
+    },
+    {
+      "model": "aigc-halloween",
+      "defaultDenoising": 0.5
+    },
+    {
+      "model": "aigc-rubber",
+      "defaultDenoising": 0.6
+    },
+    {
+      "model": "aigc-ps2game",
+      "defaultDenoising": 0.55
+    },
+    {
+      "model": "aigc-anime2",
+      "defaultDenoising": 0.65
+    },
+    {
+      "model": "aigc-real-barbie",
+      "defaultDenoising": 0.65
+    },
+    {
+      "model": "aigc-ghibli",
+      "defaultDenoising": 0.6
+    },
+    {
+      "model": "aigc-journey",
+      "defaultDenoising": 0.55
+    },
+    {
+      "model": "aigc-cartoons",
+      "defaultDenoising": 0.65
+    },
+    {
+      "model": "aigc-starry",
+      "defaultDenoising": 0.5
+    },
+    {
+      "model": "aigc-gothic",
+      "defaultDenoising": 0.75
+    },
+    {
+      "model": "aigc-maid",
+      "defaultDenoising": 0.6
+    },
+    {
+      "model": "aigc-kavaii",
+      "defaultDenoising": 0.65
+    },
+    {
+      "model": "aigc-christmas",
+      "defaultDenoising": 0.75
+    },
+    {
+      "model": "aigc-clay",
+      "defaultDenoising": 0.55
+    },
+    {
+      "model": "aigc-piske",
+      "defaultDenoising": 0.65
+    },
+    {
+      "model": "aigc-jade",
+      "defaultDenoising": 0.7
+    }
+  ]
+}
